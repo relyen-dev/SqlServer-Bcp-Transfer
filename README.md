@@ -149,3 +149,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\Test-Repository.
 - [Metadata visibility](https://learn.microsoft.com/sql/relational-databases/security/metadata-visibility-configuration)
 - [Transparent Data Encryption](https://learn.microsoft.com/sql/relational-databases/security/encryption/transparent-data-encryption)
 - [Always Encrypted with BCP](https://learn.microsoft.com/sql/connect/odbc/using-always-encrypted-with-the-odbc-driver#bulk-copy-of-encrypted-columns)
+
+## License
+
+Licensed under the [MIT License](LICENSE).
