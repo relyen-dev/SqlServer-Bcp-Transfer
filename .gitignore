@@ -1,0 +1,23 @@
+# Exported packages can contain sensitive database content.
+*.bak
+*.bacpac
+*.bcp
+*.zip
+
+# Generated transfer/package contents.
+data/
+format/
+logs/
+manifest.json
+schema.sql
+EXPORT-INCOMPLETE.txt
+IMPORT-INCOMPLETE.txt
+import-report.json
+
+# Editor and operating-system files.
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
